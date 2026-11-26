@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Singosari 3D — Jejak Kerajaan Singhasari di Malang</title>
+  <meta name="description" content="Jelajahi Singosari, Kabupaten Malang, dalam 3D: Candi Singosari, Arca Dwarapala, sawah, Kebun Teh Wonosari, dan Gunung Arjuno. Dibuat dengan Blender dan Three.js." />
+  <meta name="theme-color" content="#1d2b22" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="loader" role="status" aria-live="polite">
+    <div class="loader-inner">
+      <svg class="loader-candi" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 4l3 6h-6zM24 12h16v5H24zM20 19h24v6H20zM16 27h32v8H16zM12 37h40v12H12zM6 51h52v7H6z" fill="currentColor"/>
+      </svg>
+      <p class="loader-title">Singosari 3D</p>
+      <div class="bar"><span id="bar-fill"></span></div>
+      <p id="loader-text">Memuat lanskap… 0%</p>
+    </div>
+  </div>
+
+  <canvas id="scene" aria-label="Pemandangan 3D Singosari"></canvas>
+  <div id="labels" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#hero">Singosari<span>3D</span></a>
+    <nav>
+      <a href="#sejarah">Sejarah</a>
+      <a href="#candi">Candi</a>
+      <a href="#dwarapala">Dwarapala</a>
+      <a href="#alam">Alam</a>
+    </nav>
+    <button id="explore" class="btn-ghost" type="button" aria-pressed="false">Jelajah bebas</button>
+  </header>
+
+  <main id="content">
+    <section id="hero" class="panel hero" data-cam="cam_intro">
+      <p class="eyebrow">Kecamatan Singosari · Kabupaten Malang · Jawa Timur</p>
+      <h1>Jejak Kerajaan <em>Singhasari</em></h1>
+      <p class="lead">Menyusuri tanah bekas pusat kerajaan abad ke-13 di utara Malang — dari candi batu andesit, arca raksasa penjaga gerbang, hingga hamparan sawah dan kebun teh di kaki Gunung Arjuno.</p>
+      <p class="hint">Gulir ke bawah untuk mulai ↓</p>
+    </section>
+
+    <section id="sejarah" class="panel" data-cam="cam_sejarah">
+      <p class="eyebrow">01 · Sejarah</p>
+      <h2>Kerajaan Singhasari (1222–1292)</h2>
+      <p>Singhasari didirikan oleh <strong>Ken Arok</strong> pada tahun <strong>1222</strong>, setelah ia mengalahkan Raja Kertajaya dari Kediri dalam Pertempuran Ganter. Ken Arok bergelar <em>Sri Rajasa Sang Amurwabhumi</em>. Pusat kerajaannya berada di sekitar wilayah yang kini menjadi Singosari, Malang.</p>
+      <p>Raja terakhirnya, <strong>Kertanegara</strong> (memerintah 1268–1292), dikenal dengan cita-cita memperluas pengaruh ke luar Jawa, antara lain melalui <em>Ekspedisi Pamalayu</em> (1275), dan menolak tunduk kepada Kubilai Khan dari Dinasti Yuan.</p>
+      <p>Pada 1292 Singhasari runtuh akibat serangan Jayakatwang dari Gelang-gelang. Menantu Kertanegara, <strong>Raden Wijaya</strong>, kemudian mendirikan <strong>Majapahit</strong> pada 1293.</p>
+      <ul class="facts">
+        <li><b>1222</b><span>Ken Arok mendirikan Singhasari</span></li>
+        <li><b>1268</b><span>Kertanegara naik takhta</span></li>
+        <li><b>1292</b><span>Singhasari runtuh</span></li>
+      </ul>
+      <p class="src">Sumber utama sejarah ini: kitab <em>Pararaton</em> dan <em>Nagarakretagama</em>.</p>
+    </section>
+
+    <section id="candi" class="panel" data-cam="cam_candi">
+      <p class="eyebrow">02 · Cagar Budaya</p>
+      <h2>Candi Singosari</h2>
+      <p>Berdiri di Kelurahan Candirenggo, Kecamatan Singosari, sekitar 9 km di utara Kota Malang. Candi dari batu andesit ini juga dikenal sebagai <em>Candi Cungkup</em> atau <em>Candi Menara</em>, dan menghadap ke barat.</p>
+      <p>Candi ini diperkirakan dibangun sekitar tahun 1300 sebagai tempat pendharmaan (penghormatan) bagi Raja Kertanegara, dengan latar belakang Siwa-Buddha. Banyak hiasannya tidak rampung, sehingga candi ini diduga belum selesai dibangun.</p>
+      <ul class="facts">
+        <li><b>14,10 m</b><span>tinggi bangunan yang tersisa</span></li>
+        <li><b>13,85 m</b><span>sisi batur (alas)</span></li>
+        <li><b>1803</b><span>dilaporkan oleh Nicolaus Engelhard</span></li>
+      </ul>
+    </section>
+
+    <section id="dwarapala" class="panel" data-cam="cam_dwarapala">
+      <p class="eyebrow">03 · Penjaga Gerbang</p>
+      <h2>Arca Dwarapala</h2>
+      <p>Sekitar 300 meter di barat Candi Singosari duduk sepasang <strong>Dwarapala</strong> — arca raksasa penjaga gerbang yang membawa gada. Masing-masing dipahat dari satu blok batu andesit dan termasuk arca Dwarapala terbesar di Jawa.</p>
+      <p>Kedua arca kini dipisahkan oleh jalan. Para ahli menduga keduanya menjaga gerbang menuju kawasan penting, kemungkinan istana kerajaan, meski hal ini masih diteliti.</p>
+      <ul class="facts">
+        <li><b>±3,7 m</b><span>tinggi tiap arca</span></li>
+        <li><b>±40 ton</b><span>perkiraan berat</span></li>
+        <li><b>1982</b><span>arca selatan diangkat dari timbunan</span></li>
+      </ul>
+    </section>
+
+    <section id="alam" class="panel" data-cam="cam_teh">
+      <p class="eyebrow">04 · Alam</p>
+      <h2>Kebun Teh Wonosari</h2>
+      <p>Di Desa Toyomarto, Kecamatan Singosari, terbentang Kebun Teh Wonosari pada ketinggian 950–1.250 mdpl di lereng Gunung Arjuno. Perkebunan ini dirintis pada masa kolonial Belanda dan kini dikelola PT Perkebunan Nusantara, sekaligus menjadi tujuan agrowisata.</p>
+      <p>Di dataran rendahnya, sawah dan pohon kelapa mengelilingi kampung-kampung di sekitar candi.</p>
+    </section>
+
+    <section id="arjuno" class="panel" data-cam="cam_arjuno">
+      <p class="eyebrow">05 · Latar</p>
+      <h2>Gunung Arjuno</h2>
+      <p>Gunung Arjuno (±3.339 mdpl) menjulang di barat laut Singosari, bersama Gunung Welirang dalam satu kompleks pegunungan. Kawasan ini termasuk Taman Hutan Raya (Tahura) Raden Soerjo.</p>
+      <p class="note">Catatan: model 3D di halaman ini bergaya <em>low-poly</em> dan disederhanakan — bukan replika presisi. Jarak dan skala gunung dipadatkan agar muat dalam satu pemandangan.</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Dibuat dengan <b>Blender</b> (model, skrip Python bpy) dan <b>Three.js</b>. Data: BPCB/INCAR Jatim, Kepustakaan Candi Perpusnas, Kompas, detikJatim.</p>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
