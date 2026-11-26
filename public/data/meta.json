@@ -1,0 +1,671 @@
+{
+ "origin": {
+  "lat": -7.88774,
+  "lon": 112.66391
+ },
+ "mPerDegLon": 110266.78484702967,
+ "mPerDegLat": 110574.0,
+ "H0": 510.28,
+ "hmin": 56.13299396089327,
+ "hmax": 3311.3160199618997,
+ "core": {
+  "x0": -4290.480598398071,
+  "z0": -9148.892760000028,
+  "step": 10.0,
+  "nx": 717,
+  "nz": 1106
+ },
+ "outer": {
+  "x0": -17522.494780042132,
+  "z0": -22970.642760000028,
+  "step": 60.0,
+  "nx": 524,
+  "nz": 563
+ },
+ "coreTex": [
+  1536,
+  2371
+ ],
+ "outerTex": [
+  1024,
+  1100
+ ],
+ "landcoverClasses": {
+  "10": 519571,
+  "30": 42589,
+  "40": 94277,
+  "50": 135974,
+  "60": 591
+ },
+ "landmarks": {
+  "candi": [
+   0.0,
+   -0.07,
+   -0.0
+  ],
+  "dwarapala": [
+   -206.2,
+   0.9,
+   -93.99
+  ],
+  "toyomarto": [
+   -449.89,
+   107.93,
+   -3025.3
+  ],
+  "balai_toyomarto": [
+   -479.66,
+   109.62,
+   -3013.14
+  ],
+  "tea_factory": [
+   -2268.19,
+   445.76,
+   -7370.86
+  ],
+  "station": [
+   237.07,
+   -18.94,
+   1021.7
+  ],
+  "sumberawan": [
+   -2104.99,
+   156.64,
+   -3581.49
+  ]
+ },
+ "labels": [
+  {
+   "name": "Ketindan",
+   "place": "village",
+   "x": 2525.2,
+   "z": -6298.8,
+   "y": 47.3
+  },
+  {
+   "name": "Ngenep",
+   "place": "village",
+   "x": -4227.0,
+   "z": 1251.9,
+   "y": 28.4
+  },
+  {
+   "name": "Klampok",
+   "place": "village",
+   "x": -1454.6,
+   "z": -86.3,
+   "y": 6.8
+  },
+  {
+   "name": "Candirenggo",
+   "place": "village",
+   "x": 42.4,
+   "z": 81.1,
+   "y": -2.9
+  },
+  {
+   "name": "Watugede",
+   "place": "village",
+   "x": 555.8,
+   "z": 1618.3,
+   "y": -26.6
+  },
+  {
+   "name": "Randuagung",
+   "place": "village",
+   "x": 2113.5,
+   "z": -2607.7,
+   "y": 37.6
+  },
+  {
+   "name": "Tamanharjo",
+   "place": "village",
+   "x": 1151.1,
+   "z": 765.4,
+   "y": -10.1
+  },
+  {
+   "name": "Wonorejo",
+   "place": "village",
+   "x": 1128.2,
+   "z": -7669.6,
+   "y": 173.7
+  },
+  {
+   "name": "Gunungrejo",
+   "place": "village",
+   "x": -1849.6,
+   "z": -2460.7,
+   "y": 123.6
+  },
+  {
+   "name": "Losari",
+   "place": "village",
+   "x": 1107.3,
+   "z": -46.9,
+   "y": 4.1
+  },
+  {
+   "name": "Ardimulyo",
+   "place": "village",
+   "x": 1367.6,
+   "z": -1422.2,
+   "y": 28.1
+  },
+  {
+   "name": "Toyomarto",
+   "place": "village",
+   "x": -450.3,
+   "z": -3025.0,
+   "y": 107.9
+  },
+  {
+   "name": "Singosari",
+   "place": "town",
+   "x": 280.3,
+   "z": 531.9,
+   "y": -11.0
+  },
+  {
+   "name": "Langlang",
+   "place": "village",
+   "x": -3455.1,
+   "z": 894.3,
+   "y": 28.7
+  },
+  {
+   "name": "Purwosari Klampok",
+   "place": "village",
+   "x": -1850.9,
+   "z": 611.1,
+   "y": -3.4
+  },
+  {
+   "name": "Pagentan",
+   "place": "village",
+   "x": 440.7,
+   "z": 628.7,
+   "y": -12.3
+  },
+  {
+   "name": "Tegalrejo Barat",
+   "place": "hamlet",
+   "x": -622.9,
+   "z": -7202.5,
+   "y": 308.2
+  },
+  {
+   "name": "Turi Kulon",
+   "place": "hamlet",
+   "x": 1905.1,
+   "z": -7947.6,
+   "y": 123.6
+  },
+  {
+   "name": "Sumberpolaman",
+   "place": "hamlet",
+   "x": 2708.2,
+   "z": -4959.7,
+   "y": 50.4
+  },
+  {
+   "name": "Polaman Lor",
+   "place": "hamlet",
+   "x": 2572.3,
+   "z": -4391.3,
+   "y": 48.1
+  },
+  {
+   "name": "Polaman Kidul",
+   "place": "hamlet",
+   "x": 2174.4,
+   "z": -3999.9,
+   "y": 62.1
+  },
+  {
+   "name": "Mlaten",
+   "place": "hamlet",
+   "x": 2187.2,
+   "z": -5351.6,
+   "y": 58.2
+  },
+  {
+   "name": "Lawangindah",
+   "place": "hamlet",
+   "x": 2381.2,
+   "z": -2694.2,
+   "y": 31.8
+  },
+  {
+   "name": "Krajan",
+   "place": "hamlet",
+   "x": 2858.8,
+   "z": -3281.4,
+   "y": 28.7
+  },
+  {
+   "name": "Ketindan Selatan",
+   "place": "hamlet",
+   "x": 2239.6,
+   "z": -5655.1,
+   "y": 57.0
+  },
+  {
+   "name": "Sempol",
+   "place": "hamlet",
+   "x": 1322.9,
+   "z": -425.4,
+   "y": 11.8
+  },
+  {
+   "name": "Randugembolo",
+   "place": "hamlet",
+   "x": 1676.9,
+   "z": -1285.9,
+   "y": 24.9
+  },
+  {
+   "name": "Randugembolo",
+   "place": "hamlet",
+   "x": 1728.7,
+   "z": -1441.6,
+   "y": 26.5
+  },
+  {
+   "name": "Pringgodani",
+   "place": "hamlet",
+   "x": 1816.3,
+   "z": 638.6,
+   "y": -10.2
+  },
+  {
+   "name": "Krajan",
+   "place": "hamlet",
+   "x": 1470.8,
+   "z": -2247.6,
+   "y": 46.6
+  },
+  {
+   "name": "Gondorejo",
+   "place": "hamlet",
+   "x": 2347.8,
+   "z": 1323.2,
+   "y": -21.3
+  },
+  {
+   "name": "Damean",
+   "place": "hamlet",
+   "x": 1776.9,
+   "z": 1064.7,
+   "y": -20.7
+  },
+  {
+   "name": "Bedalipermai",
+   "place": "hamlet",
+   "x": 2675.1,
+   "z": -2210.7,
+   "y": 27.0
+  },
+  {
+   "name": "Perumahan Ptpn Gebuk",
+   "place": "hamlet",
+   "x": -1597.1,
+   "z": -8839.6,
+   "y": 432.7
+  },
+  {
+   "name": "Gebuk Utara",
+   "place": "hamlet",
+   "x": -969.5,
+   "z": -8834.8,
+   "y": 354.1
+  },
+  {
+   "name": "Wonosari",
+   "place": "hamlet",
+   "x": -2046.7,
+   "z": -6698.1,
+   "y": 390.4
+  },
+  {
+   "name": "Tlogorejo",
+   "place": "hamlet",
+   "x": 772.8,
+   "z": -7198.2,
+   "y": 190.5
+  },
+  {
+   "name": "Tegalrejo Timur",
+   "place": "hamlet",
+   "x": -69.4,
+   "z": -6796.8,
+   "y": 267.5
+  },
+  {
+   "name": "Tegalrejo Barat",
+   "place": "hamlet",
+   "x": -1413.1,
+   "z": -7319.6,
+   "y": 355.6
+  },
+  {
+   "name": "Sumbul Wetan",
+   "place": "hamlet",
+   "x": -3645.9,
+   "z": -2706.0,
+   "y": 193.2
+  },
+  {
+   "name": "Sumbul Kulon",
+   "place": "hamlet",
+   "x": -3992.5,
+   "z": -3566.6,
+   "y": 259.2
+  },
+  {
+   "name": "Sentong",
+   "place": "hamlet",
+   "x": 1125.6,
+   "z": -6847.3,
+   "y": 152.1
+  },
+  {
+   "name": "Sengkraan",
+   "place": "hamlet",
+   "x": -48.0,
+   "z": -4902.7,
+   "y": 177.7
+  },
+  {
+   "name": "Ptpn Wonosari",
+   "place": "hamlet",
+   "x": -2349.0,
+   "z": -7294.2,
+   "y": 439.8
+  },
+  {
+   "name": "Proto",
+   "place": "hamlet",
+   "x": -4157.5,
+   "z": -2869.5,
+   "y": 229.9
+  },
+  {
+   "name": "Petungwulung",
+   "place": "hamlet",
+   "x": -941.8,
+   "z": -4388.3,
+   "y": 191.7
+  },
+  {
+   "name": "Perumahan Bib",
+   "place": "hamlet",
+   "x": -2030.8,
+   "z": -5549.7,
+   "y": 313.3
+  },
+  {
+   "name": "Krewen",
+   "place": "hamlet",
+   "x": -2531.2,
+   "z": -3077.3,
+   "y": 176.9
+  },
+  {
+   "name": "Ketindan Barat",
+   "place": "hamlet",
+   "x": 1154.3,
+   "z": -6413.4,
+   "y": 163.0
+  },
+  {
+   "name": "Karangkunci",
+   "place": "hamlet",
+   "x": 814.1,
+   "z": -2646.0,
+   "y": 68.6
+  },
+  {
+   "name": "Glatik",
+   "place": "hamlet",
+   "x": -1064.2,
+   "z": -4108.4,
+   "y": 181.8
+  },
+  {
+   "name": "Clumpit",
+   "place": "hamlet",
+   "x": -1892.6,
+   "z": -2457.4,
+   "y": 125.7
+  },
+  {
+   "name": "Bodeanputuk",
+   "place": "hamlet",
+   "x": -190.7,
+   "z": -3568.5,
+   "y": 126.3
+  },
+  {
+   "name": "Tuboro",
+   "place": "hamlet",
+   "x": -2212.5,
+   "z": -635.4,
+   "y": 53.8
+  },
+  {
+   "name": "Tejosari",
+   "place": "hamlet",
+   "x": -591.8,
+   "z": -2260.9,
+   "y": 86.5
+  },
+  {
+   "name": "Suko",
+   "place": "hamlet",
+   "x": -3279.7,
+   "z": -2160.3,
+   "y": 137.3
+  },
+  {
+   "name": "Songsong",
+   "place": "hamlet",
+   "x": 838.5,
+   "z": -1860.3,
+   "y": 44.7
+  },
+  {
+   "name": "Randutelu",
+   "place": "hamlet",
+   "x": 1274.1,
+   "z": -1962.6,
+   "y": 41.8
+  },
+  {
+   "name": "Pondokcandirenggosari",
+   "place": "hamlet",
+   "x": 236.1,
+   "z": -1449.3,
+   "y": 47.0
+  },
+  {
+   "name": "Pondokcandirenggoasri",
+   "place": "hamlet",
+   "x": 289.0,
+   "z": -860.3,
+   "y": 25.9
+  },
+  {
+   "name": "Pesanggrahan",
+   "place": "hamlet",
+   "x": -680.7,
+   "z": -930.8,
+   "y": 25.7
+  },
+  {
+   "name": "Mluwo",
+   "place": "hamlet",
+   "x": -2140.7,
+   "z": -1793.2,
+   "y": 85.2
+  },
+  {
+   "name": "Kranggan",
+   "place": "hamlet",
+   "x": -1713.9,
+   "z": -1163.3,
+   "y": 46.3
+  },
+  {
+   "name": "Klampok Utara",
+   "place": "hamlet",
+   "x": -1759.2,
+   "z": -788.5,
+   "y": 28.3
+  },
+  {
+   "name": "Kebonjati",
+   "place": "hamlet",
+   "x": -3098.4,
+   "z": -1822.9,
+   "y": 122.4
+  },
+  {
+   "name": "Kebonjati",
+   "place": "hamlet",
+   "x": -2735.9,
+   "z": -1234.4,
+   "y": 90.5
+  },
+  {
+   "name": "Karangjati",
+   "place": "hamlet",
+   "x": 348.0,
+   "z": -2257.5,
+   "y": 64.4
+  },
+  {
+   "name": "Dunglengkong",
+   "place": "hamlet",
+   "x": -1274.2,
+   "z": -262.8,
+   "y": -2.1
+  },
+  {
+   "name": "Biru",
+   "place": "hamlet",
+   "x": -831.4,
+   "z": -570.0,
+   "y": 7.5
+  },
+  {
+   "name": "Rogonoto",
+   "place": "hamlet",
+   "x": 1062.6,
+   "z": 350.0,
+   "y": -2.7
+  },
+  {
+   "name": "Morotanjek",
+   "place": "hamlet",
+   "x": -722.5,
+   "z": 1403.6,
+   "y": -30.3
+  },
+  {
+   "name": "Langlang Satu",
+   "place": "hamlet",
+   "x": -3324.2,
+   "z": 960.6,
+   "y": 23.1
+  },
+  {
+   "name": "Kembang",
+   "place": "hamlet",
+   "x": -943.0,
+   "z": 852.5,
+   "y": -21.0
+  },
+  {
+   "name": "Juwet",
+   "place": "hamlet",
+   "x": -2520.7,
+   "z": 712.1,
+   "y": 7.3
+  },
+  {
+   "name": "Gentong",
+   "place": "hamlet",
+   "x": -2161.2,
+   "z": 687.2,
+   "y": 4.7
+  },
+  {
+   "name": "Gentengan",
+   "place": "hamlet",
+   "x": -1391.7,
+   "z": 1579.6,
+   "y": -35.6
+  },
+  {
+   "name": "Gebyak",
+   "place": "hamlet",
+   "x": -2058.7,
+   "z": 1405.8,
+   "y": -17.1
+  },
+  {
+   "name": "Bunder",
+   "place": "hamlet",
+   "x": -2420.7,
+   "z": 1529.6,
+   "y": -10.3
+  },
+  {
+   "name": "Langlang Empat",
+   "place": "hamlet",
+   "x": -4290.2,
+   "z": -651.7,
+   "y": 109.5
+  },
+  {
+   "name": "Ngenep Utara",
+   "place": "hamlet",
+   "x": -4115.5,
+   "z": 800.5,
+   "y": 37.7
+  },
+  {
+   "name": "Langlang Tiga",
+   "place": "hamlet",
+   "x": -3864.1,
+   "z": 246.1,
+   "y": 55.9
+  },
+  {
+   "name": "Genitri",
+   "place": "hamlet",
+   "x": -4254.6,
+   "z": 178.8,
+   "y": 69.1
+  }
+ ],
+ "peaks": {
+  "arjuno": {
+   "x": -8102.5,
+   "z": -13550.6,
+   "y": 2796.0,
+   "elev": 3306,
+   "lat": -7.76519,
+   "lon": 112.59043
+  },
+  "welirang": {
+   "x": -9782.5,
+   "z": -17030.6,
+   "y": 2620.1,
+   "elev": 3130,
+   "lat": -7.73372,
+   "lon": 112.57519
+  }
+ }
+}

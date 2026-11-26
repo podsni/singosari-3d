@@ -2,3 +2,5 @@ node_modules
 dist
 .vercel
 *.blend1
+data-raw/
+__pycache__

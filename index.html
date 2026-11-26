@@ -19,7 +19,7 @@
       </svg>
       <p class="loader-title">Singosari 3D</p>
       <div class="bar"><span id="bar-fill"></span></div>
-      <p id="loader-text">Memuat lanskap… 0%</p>
+      <p id="loader-text">Memuat peta… 0%</p>
     </div>
   </div>
 
@@ -32,8 +32,10 @@
       <a href="#sejarah">Sejarah</a>
       <a href="#candi">Candi</a>
       <a href="#dwarapala">Dwarapala</a>
-      <a href="#alam">Alam</a>
+      <a href="#toyomarto">Toyomarto</a>
+      <a href="#alam">Kebun Teh</a>
     </nav>
+    <button id="quality" class="btn-ghost" type="button">Grafis</button>
     <button id="explore" class="btn-ghost" type="button" aria-pressed="false">Jelajah bebas</button>
   </header>
 
@@ -41,7 +43,8 @@
     <section id="hero" class="panel hero" data-cam="cam_intro">
       <p class="eyebrow">Kecamatan Singosari · Kabupaten Malang · Jawa Timur</p>
       <h1>Jejak Kerajaan <em>Singhasari</em></h1>
-      <p class="lead">Menyusuri tanah bekas pusat kerajaan abad ke-13 di utara Malang — dari candi batu andesit, arca raksasa penjaga gerbang, hingga hamparan sawah dan kebun teh di kaki Gunung Arjuno.</p>
+      <p class="lead">Menyusuri tanah bekas pusat kerajaan abad ke-13 di utara Malang — dari candi batu andesit, arca raksasa penjaga gerbang, Desa Toyomarto, hingga kebun teh di lereng Gunung Arjuno.</p>
+      <p class="badge">Peta 3D dari data asli: elevasi SRTM, citra Sentinel-2, tutupan lahan ESA WorldCover, dan ±9.100 bangunan serta ±4.800 ruas jalan OpenStreetMap.</p>
       <p class="hint">Gulir ke bawah untuk mulai ↓</p>
     </section>
 
@@ -83,24 +86,48 @@
       </ul>
     </section>
 
+    <section id="toyomarto" class="panel" data-cam="cam_toyomarto">
+      <p class="eyebrow">04 · Desa</p>
+      <h2>Desa Toyomarto</h2>
+      <p>Desa Toyomarto berada di Kecamatan Singosari, di kaki lereng tenggara Gunung Arjuno. Desa ini terdiri dari tujuh dusun: Bodean Krajan, Ngujung, Sumberawan, Bodean Putuk, Glatik, Petung Wulung, dan Wonosari.</p>
+      <p>Di Dusun Sumberawan berdiri <strong>Candi Sumberawan</strong>, candi Buddha berbentuk stupa. Dusun Wonosari menjadi lokasi Kebun Teh Wonosari. Warga Toyomarto juga dikenal sebagai perajin cobek batu, sandal spons, dan klompen (sandal kayu).</p>
+      <p>Setiap tahun desa ini menggelar upacara adat <em>Grama Tirta</em>, yang menyatukan air dari tujuh mata air di tujuh dusun.</p>
+      <ul class="facts">
+        <li><b>7</b><span>dusun</span></li>
+        <li><b>±620 m</b><span>elevasi sekitar balai desa (DEM)</span></li>
+        <li><b>3 km</b><span>di utara Candi Singosari</span></li>
+      </ul>
+      <p class="note">Batas administratif Desa Toyomarto belum tersedia di OpenStreetMap, jadi peta ini hanya menandai balai desa dan nama-nama dusun.</p>
+    </section>
+
     <section id="alam" class="panel" data-cam="cam_teh">
-      <p class="eyebrow">04 · Alam</p>
+      <p class="eyebrow">05 · Alam</p>
       <h2>Kebun Teh Wonosari</h2>
       <p>Di Desa Toyomarto, Kecamatan Singosari, terbentang Kebun Teh Wonosari pada ketinggian 950–1.250 mdpl di lereng Gunung Arjuno. Perkebunan ini dirintis pada masa kolonial Belanda dan kini dikelola PT Perkebunan Nusantara, sekaligus menjadi tujuan agrowisata.</p>
-      <p>Di dataran rendahnya, sawah dan pohon kelapa mengelilingi kampung-kampung di sekitar candi.</p>
+      <p>Di peta ini, area kebun teh mengikuti poligon "Kebun Teh Wonosari" dari OpenStreetMap, dan barisan tanamannya mengikuti garis kontur lereng.</p>
     </section>
 
     <section id="arjuno" class="panel" data-cam="cam_arjuno">
-      <p class="eyebrow">05 · Latar</p>
+      <p class="eyebrow">06 · Latar</p>
       <h2>Gunung Arjuno</h2>
       <p>Gunung Arjuno (±3.339 mdpl) menjulang di barat laut Singosari, bersama Gunung Welirang dalam satu kompleks pegunungan. Kawasan ini termasuk Taman Hutan Raya (Tahura) Raden Soerjo.</p>
-      <p class="note">Catatan: model 3D di halaman ini bergaya <em>low-poly</em> dan disederhanakan — bukan replika presisi. Jarak dan skala gunung dipadatkan agar muat dalam satu pemandangan.</p>
+      <p class="note">Posisi dan skala peta ini sesuai aslinya (1 unit = 1 meter). Bentuk bangunan disederhanakan dari jejak bangunan OpenStreetMap, dengan tinggi yang diperkirakan. *Puncak di model ±3.306 m karena resolusi DEM sekitar 60 m di area gunung.</p>
     </section>
   </main>
 
   <footer class="foot">
-    <p>Dibuat dengan <b>Blender</b> (model, skrip Python bpy) dan <b>Three.js</b>. Data: BPCB/INCAR Jatim, Kepustakaan Candi Perpusnas, Kompas, detikJatim.</p>
+    <p>Dibuat dengan <b>Blender</b> (skrip Python bpy: bangunan, jalan, candi, arca) dan <b>Three.js</b>.</p>
+    <p class="credits">Data peta: © kontributor <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (ODbL) · Elevasi: AWS Terrain Tiles (SRTM, NASA) · Citra: <a href="https://s2maps.eu">Sentinel-2 cloudless 2016 oleh EOX IT Services GmbH</a> (CC BY 4.0, data Copernicus Sentinel yang dimodifikasi) · Tutupan lahan: ESA WorldCover 2021 (CC BY 4.0). Fakta: BPCB/INCAR Jatim, Kepustakaan Candi Perpusnas, Kompas, detikJatim, Pemkab Malang, Gramaswara UB.</p>
   </footer>
+
+  <div id="flybar" aria-label="Lompat ke lokasi">
+    <button data-fly="candi">Candi Singosari</button><button data-fly="dwarapala">Dwarapala</button><button data-fly="balai_toyomarto">Toyomarto</button><button data-fly="sumberawan">Candi Sumberawan</button><button data-fly="tea_factory">Kebun Teh</button><button data-fly="arjuno">Arjuno</button>
+  </div>
+  <aside id="minimap">
+    <button class="mm-toggle" type="button" aria-label="Tampilkan/sembunyikan peta mini">Peta</button>
+    <canvas width="220" height="340"></canvas>
+    <p class="mm-info">–</p>
+  </aside>
 
   <script type="module" src="/src/main.js"></script>
 </body>
